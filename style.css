@@ -45,6 +45,7 @@ ul {
     padding: 8px;
     margin:4px;
     max-width: 400px;
+    padding-left: 115px;
 }
 .ctn {
     display:flex;
@@ -55,4 +56,39 @@ ul {
 .i {
     width:200px;
     max-width: 400px;
+}
+.button {
+    background-color: #3882F6;
+    font-size:16px;
+    font-weight:900;
+    color:#1F2937;
+    padding:8px 30px;
+    border-radius: 10px;
+}
+.cards {
+    display:flex;
+    gap:30px;
+    justify-content: center;
+    padding:15px;
+    margin-bottom:50px;
+}
+#info {
+    display:flex;
+    flex-direction:column;
+}
+.it {
+    width:200px;
+}
+.title {
+    display:flex;
+    font-size:24px;
+    font-weight: 700;
+    justify-content: center;
+    margin-top: 30px;
+}
+.subtext {
+    display:flex;
+    flex-wrap:wrap;
+    max-width: 200px;
+    text-align: center;
 }
